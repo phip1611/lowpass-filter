@@ -42,7 +42,7 @@ audio-visualizer = "0.8" # to visualize the output
 biquad = "0.6"
 criterion = { version = "0.8", features = ["html_reports"] }
 hound = "3.5"
-itertools = "0.15"
+itertools = "0.16"
 spectrum-analyzer = { version = "2.0", default-features = false, features = [] }
 
 [[bench]]
